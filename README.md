@@ -40,3 +40,4 @@ Assuming the old partitions are in a directory named `old/`:
 ```
 payload_dumper --diff payload.bin
 ```
+# payload_dumper
